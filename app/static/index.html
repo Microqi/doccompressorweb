@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DocCompressorWeb</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>在线文档压缩</h1>
+        <p>仅支持上传 PDF / DOCX，生成三档压缩版本（极致 / 适中 / 基础）。</p>
+      </header>
+
+      <section class="card">
+        <form id="uploadForm">
+          <label class="file">
+            <input id="fileInput" type="file" name="file" accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document" />
+            <span>选择文件</span>
+          </label>
+          <button id="uploadBtn" type="submit">开始压缩</button>
+        </form>
+
+        <div id="meta" class="meta" hidden></div>
+        <div class="progressWrap" id="progressWrap" hidden>
+          <div class="progressLabel"><span id="progressText">0%</span></div>
+          <progress id="progressBar" max="100" value="0"></progress>
+        </div>
+        <div id="status" class="status" hidden></div>
+        <div id="outputs" class="outputs" hidden></div>
+      </section>
+
+      <footer class="footer">
+        <span>Backend: FastAPI · Frontend: Vanilla</span>
+      </footer>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
+

@@ -1,0 +1,10 @@
+.venv/
+tmp/
+__pycache__/
+*.pyc
+.cursor/
+.cursor-server/
+.DS_Store
+*.log
+
+
